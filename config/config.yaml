@@ -1,0 +1,2 @@
+data_path: data/diabetes.csv
+model_path: models/diabetes_pipeline.pkl
